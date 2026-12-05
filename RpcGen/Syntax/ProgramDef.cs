@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class ProgramDef(IdentifierToken identifier, IList<VersionDef> versions, Value value) : IDefinition
+internal class ProgramDef(IdentifierToken identifier, IList<VersionDef> versions, Value value) : IDefinition
 {
     public IdentifierToken Identifier { get; } = identifier;
 

@@ -2,7 +2,7 @@
 
 namespace RpcGen;
 
-public class ProtoReader : TextReader
+internal class ProtoReader : TextReader
 {
     private const int EOS = -1;
 

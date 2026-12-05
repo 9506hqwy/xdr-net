@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class UnionDef(
+internal class UnionDef(
     IdentifierToken identifier,
     Declaration condition,
     IList<CaseSpec> cases,

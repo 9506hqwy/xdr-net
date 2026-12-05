@@ -1,5 +1,5 @@
 ﻿namespace RpcGen;
 
-public sealed class IdentifierToken : Token
+internal sealed class IdentifierToken : Token
 {
 }

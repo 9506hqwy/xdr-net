@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public enum ReservedType
+internal enum ReservedType
 {
     [KeywordValue("case")]
     KeywordCase,

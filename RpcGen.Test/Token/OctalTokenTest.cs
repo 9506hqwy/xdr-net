@@ -1,5 +1,6 @@
 ﻿namespace RpcGen.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class OctalTokenTest
 {
@@ -47,3 +48,4 @@ public class OctalTokenTest
         Assert.AreEqual(8ul, value);
     }
 }
+#pragma warning restore CA1515

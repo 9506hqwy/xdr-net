@@ -6,7 +6,7 @@ using Xdr;
 
 namespace RpcGen;
 
-public class Generator(Specification spec)
+internal class Generator(Specification spec)
 {
     private readonly Specification spec = spec;
 
@@ -150,11 +150,11 @@ public class Generator(Specification spec)
         TokenUtility.ToProperty(type, identifier, out var field, out var prop);
 
         _ = prop.CustomAttributes.Add(new CodeAttributeDeclaration(
-            typeof(XdrUnionDefaultAttribute).FullName!));
+            typeof(XdrUnionDefaultAttribute).FullName));
         if (fixedValue is not null)
         {
             _ = prop.CustomAttributes.Add(new CodeAttributeDeclaration(
-                typeof(XdrFixedLengthAttribute).FullName!,
+                typeof(XdrFixedLengthAttribute).FullName,
                 new CodeAttributeArgument(new CodePrimitiveExpression(fixedValue))));
         }
 
@@ -171,12 +171,12 @@ public class Generator(Specification spec)
             out var prop);
 
         _ = prop.CustomAttributes.Add(new CodeAttributeDeclaration(
-            typeof(XdrElementOrderAttribute).FullName!,
+            typeof(XdrElementOrderAttribute).FullName,
             new CodeAttributeArgument(new CodePrimitiveExpression(idx))));
         if (fixedValue is not null)
         {
             _ = prop.CustomAttributes.Add(new CodeAttributeDeclaration(
-                typeof(XdrFixedLengthAttribute).FullName!,
+                typeof(XdrFixedLengthAttribute).FullName,
                 new CodeAttributeArgument(new CodePrimitiveExpression(fixedValue))));
         }
 
@@ -190,7 +190,7 @@ public class Generator(Specification spec)
         {
             IsEnum = true,
         };
-        _ = cls.CustomAttributes.Add(new CodeAttributeDeclaration(typeof(SerializableAttribute).FullName!));
+        _ = cls.CustomAttributes.Add(new CodeAttributeDeclaration(typeof(SerializableAttribute).FullName));
 
         foreach ((var field, var value) in enumd.Body)
         {
@@ -214,8 +214,8 @@ public class Generator(Specification spec)
         {
             IsPartial = true,
         };
-        _ = cls.CustomAttributes.Add(new CodeAttributeDeclaration(typeof(SerializableAttribute).FullName!));
-        _ = cls.CustomAttributes.Add(new CodeAttributeDeclaration(typeof(XdrStructAttribute).FullName!));
+        _ = cls.CustomAttributes.Add(new CodeAttributeDeclaration(typeof(SerializableAttribute).FullName));
+        _ = cls.CustomAttributes.Add(new CodeAttributeDeclaration(typeof(XdrStructAttribute).FullName));
 
         for (int i = 0; i < structd.Body.Count; i++)
         {
@@ -236,7 +236,7 @@ public class Generator(Specification spec)
         {
             IsPartial = true,
         };
-        _ = cls.CustomAttributes.Add(new CodeAttributeDeclaration(typeof(SerializableAttribute).FullName!));
+        _ = cls.CustomAttributes.Add(new CodeAttributeDeclaration(typeof(SerializableAttribute).FullName));
         _ = cls.BaseTypes.Add(xdrUnionType);
 
         var ctor = new CodeConstructor

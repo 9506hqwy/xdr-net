@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public enum WhitespaceType
+internal enum WhitespaceType
 {
     [KeywordValue(" ")]
     Ws,

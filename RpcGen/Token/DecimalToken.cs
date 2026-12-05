@@ -2,7 +2,7 @@
 
 namespace RpcGen;
 
-public sealed class DecimalToken : NumberToken
+internal sealed class DecimalToken : NumberToken
 {
     public override object GetValue<T>()
     {

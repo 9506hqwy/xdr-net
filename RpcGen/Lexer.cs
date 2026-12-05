@@ -3,7 +3,7 @@ using System.Text.RegularExpressions;
 
 namespace RpcGen;
 
-public class Lexer(ProtoReader reader)
+internal class Lexer(ProtoReader reader)
 {
     private const int EOS = -1;
 

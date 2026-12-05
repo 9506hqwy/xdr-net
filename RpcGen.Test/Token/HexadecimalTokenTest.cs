@@ -1,5 +1,6 @@
 ﻿namespace RpcGen.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class HexadecimalTokenTest
 {
@@ -47,3 +48,4 @@ public class HexadecimalTokenTest
         Assert.AreEqual(16ul, value);
     }
 }
+#pragma warning restore CA1515

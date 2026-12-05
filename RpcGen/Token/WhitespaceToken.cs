@@ -1,5 +1,5 @@
 ﻿namespace RpcGen;
 
-public sealed class WhitespaceToken : Token
+internal sealed class WhitespaceToken : Token
 {
 }

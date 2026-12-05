@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public sealed class OctalToken : NumberToken
+internal sealed class OctalToken : NumberToken
 {
     public override object GetValue<T>()
     {

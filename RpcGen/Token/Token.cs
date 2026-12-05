@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public abstract class Token
+internal abstract class Token
 {
     public Position Position { get; set; } = Position.Empty;
 

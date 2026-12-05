@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public abstract class NumberToken : Token
+internal abstract class NumberToken : Token
 {
 #pragma warning disable CA1721
     public abstract object GetValue<T>();

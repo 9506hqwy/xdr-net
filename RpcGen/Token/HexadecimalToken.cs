@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public sealed class HexadecimalToken : NumberToken
+internal sealed class HexadecimalToken : NumberToken
 {
     public override object GetValue<T>()
     {

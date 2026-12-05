@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class EnumDef(IdentifierToken identifier, IDictionary<IdentifierToken, Value> body) : IDefinition
+internal class EnumDef(IdentifierToken identifier, IDictionary<IdentifierToken, Value> body) : IDefinition
 {
     public IdentifierToken Identifier { get; } = identifier;
 

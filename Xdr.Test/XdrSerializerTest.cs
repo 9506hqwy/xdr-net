@@ -1,5 +1,6 @@
 ﻿namespace Xdr.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class XdrSerializerTest
 {
@@ -349,3 +350,4 @@ public class XdrSerializerTest
         public XdrOption<int>? A { get; set; }
     }
 }
+#pragma warning restore CA1515

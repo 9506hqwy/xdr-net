@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class VersionDef(IdentifierToken identifier, IList<ProcedureDef> procedures, Value value)
+internal class VersionDef(IdentifierToken identifier, IList<ProcedureDef> procedures, Value value)
 {
     public IdentifierToken Identifier { get; } = identifier;
 

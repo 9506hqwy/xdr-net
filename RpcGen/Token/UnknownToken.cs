@@ -1,5 +1,5 @@
 ﻿namespace RpcGen;
 
-public sealed class UnknownToken : Token
+internal sealed class UnknownToken : Token
 {
 }

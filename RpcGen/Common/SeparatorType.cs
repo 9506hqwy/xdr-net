@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public enum SeparatorType
+internal enum SeparatorType
 {
     [KeywordValue("}")]
     BraceEnd,

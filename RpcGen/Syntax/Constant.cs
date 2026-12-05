@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class Constant
+internal class Constant
 {
     public Constant(IdentifierToken identifier)
     {

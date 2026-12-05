@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class TokenReader(Lexer lexer)
+internal class TokenReader(Lexer lexer)
 {
     private readonly IEnumerator<Token> tokens = lexer
             .Enumerate()

@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class TypeSpecifier
+internal class TypeSpecifier
 {
     public TypeSpecifier(IdentifierToken identifier)
     {

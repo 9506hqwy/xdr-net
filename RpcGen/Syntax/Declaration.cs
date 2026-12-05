@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class Declaration(TypeSpecifier typeSpec, string identifier, bool optional, Value? @fixed, bool variable) : IDefinition
+internal class Declaration(TypeSpecifier typeSpec, string identifier, bool optional, Value? @fixed, bool variable) : IDefinition
 {
     private const string VoidIdentifier = "void";
 

@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class ConstantDef(IdentifierToken identifier, Constant constant) : IDefinition
+internal class ConstantDef(IdentifierToken identifier, Constant constant) : IDefinition
 {
     public IdentifierToken Identifier { get; } = identifier;
 

@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class Value
+internal class Value
 {
     public Value(IdentifierToken token)
     {

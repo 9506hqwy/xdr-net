@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class Position
+internal class Position
 {
     public static Position Empty { get; } = new Position();
 

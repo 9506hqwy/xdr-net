@@ -2,7 +2,7 @@
 
 namespace RpcGen;
 
-public class Keyword
+internal class Keyword
 {
     private static readonly Keyword[] Reserved = [.. Enumerate(typeof(ReservedType)).OrderBy(k => k.Value)];
 

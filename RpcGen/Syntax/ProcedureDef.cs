@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class ProcedureDef(IdentifierToken identifier, TypeSpecifier returnType, TypeSpecifier argType, Value value)
+internal class ProcedureDef(IdentifierToken identifier, TypeSpecifier returnType, TypeSpecifier argType, Value value)
 {
     public TypeSpecifier ArgType { get; } = argType;
 

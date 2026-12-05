@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class StructDef(IdentifierToken identifier, IList<Declaration> body) : IDefinition
+internal class StructDef(IdentifierToken identifier, IList<Declaration> body) : IDefinition
 {
     public IdentifierToken Identifier { get; } = identifier;
 

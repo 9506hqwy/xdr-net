@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class Specification(IDefinition[] definitions)
+internal class Specification(IDefinition[] definitions)
 {
 #pragma warning disable CA1819
     public IDefinition[] Definitions { get; } = definitions;

@@ -1,6 +1,7 @@
 ﻿namespace Xdr.Test;
 
 #pragma warning disable CA1812
+#pragma warning disable CA1515
 [TestClass]
 public class XdrDeserializerTest
 {
@@ -354,7 +355,7 @@ public class XdrDeserializerTest
     {
         var bytes = new byte[] { 0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x02 };
         var v = (StructFixedArrayTest)XdrDeserializer.Deserialize<StructFixedArrayTest>(bytes, out var rest);
-        CollectionAssert.AreEqual(FixedArray, v!.A);
+        CollectionAssert.AreEqual(FixedArray, v.A);
         Assert.IsFalse(rest.Any());
     }
 
@@ -363,7 +364,7 @@ public class XdrDeserializerTest
     {
         var bytes = new byte[] { 0x00, 0x00, 0x00, 0x02, 0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x02 };
         var v = (StructVariableArrayTest)XdrDeserializer.Deserialize<StructVariableArrayTest>(bytes, out var rest);
-        CollectionAssert.AreEqual(new List<int> { 1, 2 }, v!.A);
+        CollectionAssert.AreEqual(new List<int> { 1, 2 }, v.A);
         Assert.IsFalse(rest.Any());
     }
 
@@ -426,4 +427,5 @@ public class XdrDeserializerTest
         public XdrOption<int>? A { get; set; }
     }
 }
+#pragma warning restore CA1515
 #pragma warning restore CA1812

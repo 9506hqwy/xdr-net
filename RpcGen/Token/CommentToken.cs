@@ -1,5 +1,5 @@
 ﻿namespace RpcGen;
 
-public sealed class CommentToken : Token
+internal sealed class CommentToken : Token
 {
 }

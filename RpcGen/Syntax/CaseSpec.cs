@@ -1,6 +1,6 @@
 ﻿namespace RpcGen;
 
-public class CaseSpec(IList<Value> values, Declaration decl)
+internal class CaseSpec(IList<Value> values, Declaration decl)
 {
     public Declaration Declaration { get; } = decl;
 

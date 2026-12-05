@@ -1,5 +1,6 @@
 ﻿namespace RpcGen.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class ProtoReaderTest
 {
@@ -114,3 +115,4 @@ public class ProtoReaderTest
         Assert.IsTrue(reader.EndOfStream);
     }
 }
+#pragma warning restore CA1515
